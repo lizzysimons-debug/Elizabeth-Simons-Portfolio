@@ -32,7 +32,7 @@ const projectData = {
     platform: "ArcGIS",
     timeline: "1 day",
     image: "assets/painting1.png",
-    link: "https://hopeworkscamden.maps.arcgis.com/apps/mapviewer/index.html?webmap=08d7dfc42d3242308e4618ee139763ae",
+    link: "https://hopeworkscamden.maps.arcgis.com/apps/mapviewer/index.html?webmap=e70fc5f2748042b685a9216f376a5c04",
   },
   painting2: {
     title: "Wordpress",
@@ -48,7 +48,7 @@ const projectData = {
     platform: "Figma",
     timeline: "1-2 days",
     image: "assets/painting3.png",
-    link: "https://www.figma.com/design/05FSfyh4KYk0ZqHQcZJTzE/CityCare-Health?node-id=0-1&t=CQs1No9KuXYRXNTa-1",
+    link: "https://www.figma.com/design/05FSfyh4KYk0ZqHQcZJTzE/CityCare-Health?t=1jtzB7FPjX59r9P4-1",
   },
   painting4: {
     title: "Production Test",
@@ -64,7 +64,7 @@ const projectData = {
     platform: "Figma",
     timeline: "2-3 days",
     image: "assets/painting5.png",
-    link: "https://www.figma.com/design/8MeU6sM9zKEr0ES3uEbjLw/Personal-Website?node-id=0-1&t=PclDdFYHR98zY4k9-1",
+    link: "https://www.figma.com/design/8MeU6sM9zKEr0ES3uEbjLw/Personal-Website?node-id=0-1&t=1jtzB7FPjX59r9P4-1",
   },
   painting6: {
     title: "Personal Website",
@@ -80,7 +80,7 @@ const projectData = {
     platform: "Figma",
     timeline: "1 Day",
     image: "assets/painting7.png",
-    link: "https://www.figma.com/design/h0gR4pe2bPKqVRL7jW29ju/Glow-District-Beauty?node-id=0-1&t=54MLflVCsWsmzSdm-1",
+    link: "https://www.figma.com/design/h0gR4pe2bPKqVRL7jW29ju/Glow-District-Beauty?t=1jtzB7FPjX59r9P4-1",
   },
   painting8: {
     title: "BSD Projects",
