@@ -32,7 +32,7 @@ const projectData = {
     platform: "ArcGIS",
     timeline: "1 day",
     image: "assets/painting1.png",
-    link: "https://arcg.is/jSK5D1",
+    link: "https://arcg.is/0aXKba0",
   },
   painting2: {
     title: "Wordpress",
