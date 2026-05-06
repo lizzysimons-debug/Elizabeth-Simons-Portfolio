@@ -32,7 +32,7 @@ const projectData = {
     platform: "ArcGIS",
     timeline: "1 day",
     image: "assets/painting1.png",
-    link: "https://hopeworkscamden.maps.arcgis.com/apps/mapviewer/index.html?webmap=e70fc5f2748042b685a9216f376a5c04",
+    link: "https://arcg.is/jSK5D1",
   },
   painting2: {
     title: "Wordpress",
